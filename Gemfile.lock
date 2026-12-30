@@ -1,3 +1,13 @@
+GIT
+  remote: https://github.com/jekyll/minima.git
+  revision: 5f61d94ebef3b505f5a3726ad2d16beb1108ae9b
+  ref: 5f61d94
+  specs:
+    minima (3.0.0.dev)
+      jekyll (>= 3.5, < 5.0)
+      jekyll-feed (~> 0.9)
+      jekyll-seo-tag (~> 2.1)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -121,6 +131,7 @@ DEPENDENCIES
   jekyll-remote-theme
   jekyll-seo-tag
   json (~> 2.19)
+  minima!
 
 BUNDLED WITH
    2.5.14
